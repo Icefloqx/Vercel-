@@ -1,0 +1,7 @@
+gradio
+duckduckgo-search
+Pillow
+python-dotenv
+google-generativeai
+fastapi
+uvicorn
